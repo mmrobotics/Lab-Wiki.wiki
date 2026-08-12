@@ -59,7 +59,7 @@ The drive is configured such that the analog input uses 540 rpm/Volt to interpre
 
 The JIMEE's motor gets power from a MEAN WELL USA UHP-1000-36 36V power supply set to supply 43 Volts to the motor. More information about the power supply can be found [here](https://www.digikey.com/en/products/detail/mean-well-usa-inc/UHP-1000-36/10056330).
 
-Interrupting the flow of current between the power supply and the servo drive is a relay that is activated by the emergency stop on the [UR5e Robot Arm](UR5e.md). As such, **the UR5e must be turned on in order for power to be delivered from the power supply to the servo drive.** Once the UR5e is turned on, the relay will close the contacts and allow power to be delivered to the servo drive. If the emergency stop on the UR5e's teach pendant is pressed, the relay will lose power and the contacts will open, disconnecting power from the servo drive.
+Interrupting the flow of current between the power supply and the servo drive is a relay that is activated by the emergency stop on the [UR5e Robot Arm](https://github.com/mmrobotics/Lab-Wiki/wiki/UR5e). As such, **the UR5e must be turned on in order for power to be delivered from the power supply to the servo drive.** Once the UR5e is turned on, the relay will close the contacts and allow power to be delivered to the servo drive. If the emergency stop on the UR5e's teach pendant is pressed, the relay will lose power and the contacts will open, disconnecting power from the servo drive.
 
 The following table indicates the configuration of the relay:
 

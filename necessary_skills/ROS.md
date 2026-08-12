@@ -12,10 +12,10 @@
 
 In order to learn ROS you need to have relatively strong existing knowledge in computer science and programming. You do not need to be an expert, but you will need to know more than you might think and you shouldn't expect to pick it up in just a few days, especially if your background doesn't include much computer science. Frankly, knowing MATLAB and Arudino is a great start, but if that's all you have experience with you will find yourself lost very quickly. None of this is meant to deter you from learning this very important and useful tool. Rather it is meant to make sure you are successful and help you avoid becoming frustrated and overwhelmed (one must learn to walk before they learn to run). To make sure you're prepared to succeed, the following is a list of things you **must** be comfortable with before you attempt to learn ROS:
 
- - Using a [terminal and command line tools](Linux.md)
+ - Using a [terminal and command line tools](https://github.com/mmrobotics/Lab-Wiki/wiki/Linux)
  - Strong programming knowledge in **at least one**, but ideally both of:
-    - [C++](C_and_Cpp.md) and [CMake](CMake.md)
-    - [Python](Python.md)
+    - [C++](https://github.com/mmrobotics/Lab-Wiki/wiki/C_and_Cpp) and [CMake](https://github.com/mmrobotics/Lab-Wiki/wiki/CMake)
+    - [Python](https://github.com/mmrobotics/Lab-Wiki/wiki/Python)
 
 All in all, the more you understand about programming and the logistics of programming, the better off you are. So don't shy away from that computer science goodness.
 
@@ -243,6 +243,6 @@ If you are using a system installation of ROS, it is not recommended to use cond
 
 ### Installing ROS in a Conda Environment using Robostack
 
-It is recommended to install and use ROS 1 within a conda environment via [Robostack](https://robostack.github.io/) (See the [Python page](Python.md) to learn about Anaconda, conda, and conda environments).
+It is recommended to install and use ROS 1 within a conda environment via [Robostack](https://robostack.github.io/) (See the [Python page](https://github.com/mmrobotics/Lab-Wiki/wiki/Python) to learn about Anaconda, conda, and conda environments).
 
 At the present time, using ROS 2 with conda and Robostack is not recommended. Robostack thru ROS 2 Humble is experimental and you will probably run into issues. For now, stick with a system install of ROS and [virtualenv](https://virtualenv.pypa.io/en/stable/) or [venv](https://docs.python.org/3/library/venv.html) for your Python virtual environments.

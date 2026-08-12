@@ -8,7 +8,7 @@
 ---
 ## Introduction
 
-Python is an interpreted programming language (i.e. not compiled like [C++](C_and_Cpp.md)) in which a *Python script* is written and subsequently executed via a Python interpreter. In this sense, Python is similar to MATLAB. Python is well known as a language that is easy to learn with a concise and easy-to-read syntax. It is used most commonly for data science applications (e.g. machine learning, deep learning, computer vision, etc) and is one of the two main languages used to write programs with [ROS](ROS.md). The major drawback of Python is its speed. Python tends to rely on bindings to compiled C-based libraries to improve performance. It is recommended to install Python using some flavor of Conda distribution (see the *Anaconda and Conda* section below).
+Python is an interpreted programming language (i.e. not compiled like [C++](https://github.com/mmrobotics/Lab-Wiki/wiki/C_and_Cpp)) in which a *Python script* is written and subsequently executed via a Python interpreter. In this sense, Python is similar to MATLAB. Python is well known as a language that is easy to learn with a concise and easy-to-read syntax. It is used most commonly for data science applications (e.g. machine learning, deep learning, computer vision, etc) and is one of the two main languages used to write programs with [ROS](https://github.com/mmrobotics/Lab-Wiki/wiki/ROS). The major drawback of Python is its speed. Python tends to rely on bindings to compiled C-based libraries to improve performance. It is recommended to install Python using some flavor of Conda distribution (see the *Anaconda and Conda* section below).
 
 ---
 ## Python Documentation and Resources
@@ -25,7 +25,7 @@ Python is an interpreted programming language (i.e. not compiled like [C++](C_an
 - [Virtualenv Documentation](https://virtualenv.pypa.io/en/stable/)
     - Virtualenv is a tool to create isolated Python environments. Since Python 3.3, a subset of it has been integrated into the Python Standard Library under the [venv module](https://docs.python.org/3/library/venv.html).
 - [Setuptools Documentation](https://setuptools.pypa.io/en/latest/index.html)
-    - Setuptools is a fully-featured, actively-maintained, and stable library designed to facilitate packaging Python projects. This documentation is where you can go to learn about the format of python packages (such knowledge is very useful for users of [ROS](ROS.md)).
+    - Setuptools is a fully-featured, actively-maintained, and stable library designed to facilitate packaging Python projects. This documentation is where you can go to learn about the format of python packages (such knowledge is very useful for users of [ROS](https://github.com/mmrobotics/Lab-Wiki/wiki/ROS)).
     - Be aware that `setup.py` files were the norm until `setuptools` version 61.0.0 (released early 2022) when they were superseded by `pyproject.toml` files (see [PEP-621](https://peps.python.org/pep-0621/)). The use of `setup.py` files is now discouraged but is still used by ROS python packages.
     - Here is a useful [blog post](https://ianhopkinson.org.uk/2022/02/understanding-setup-py-setup-cfg-and-pyproject-toml-in-python/) by Ian Hopkinson explaining `setup.py`, `setup.cfg`, and `pyproject.toml` files.
 

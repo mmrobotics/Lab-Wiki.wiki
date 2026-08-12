@@ -8,7 +8,7 @@
 ---
 ## Introduction
 
-Git is a distributed Version Control System (DVCS) used primarily to keep track of changes in source code. Learning how to use Git is required by everyone in the lab (even if they never write any code) because this wiki is [managed as a Git repository of Markdown files](Editing_the_Wiki.md).
+Git is a distributed Version Control System (DVCS) used primarily to keep track of changes in source code. Learning how to use Git is required by everyone in the lab (even if they never write any code) because this wiki is [managed as a Git repository of Markdown files](https://github.com/mmrobotics/Lab-Wiki/wiki/Editing_the_Wiki).
 
 Those who write code (including MATLAB code) for research projects during their time in the lab must manage their code in Git repositories. There are several advantages when using Git.
 
@@ -22,7 +22,7 @@ You can push your local changes to a cloud-based Git repository and mitigate the
 
 #### Our lab has a GitHub organzation
 
-For these reasons, our lab has an organization on GitHub to host Git repositories containing research project code. Repositories created in this workspace belong to the lab and can be modified by members of the workspace. Once you learn Git, please see the lab [Git Standards](../Git_Standards.md) for lab standards relating to the use of Git repositories and GitHub.
+For these reasons, our lab has an organization on GitHub to host Git repositories containing research project code. Repositories created in this workspace belong to the lab and can be modified by members of the workspace. Once you learn Git, please see the lab [Git Standards](https://github.com/mmrobotics/Lab-Wiki/wiki/Git_Standards) for lab standards relating to the use of Git repositories and GitHub.
 
 ---
 ## Using Git
@@ -33,7 +33,7 @@ Git is a program that is invoked via the command-line command `git`. As such the
 
 #### Git Bash on Windows
 
-Git Bash allows you to use Git in a Bash shell for Windows (i.e. on the command line like you would on Linux). The easiest way to install and use Git Bash on Windows is to install it from the [Git for Windows](https://gitforwindows.org/) project. Installing Git Bash can be a bit confusing so see [Installing Git Bash on Windows](Git_Bash_Windows_Installation.md) for help.
+Git Bash allows you to use Git in a Bash shell for Windows (i.e. on the command line like you would on Linux). The easiest way to install and use Git Bash on Windows is to install it from the [Git for Windows](https://gitforwindows.org/) project. Installing Git Bash can be a bit confusing so see [Installing Git Bash on Windows](https://github.com/mmrobotics/Lab-Wiki/wiki/Git_Bash_Windows_Installation) for help.
 
 Once Git Bash is installed, you can pull up a Git Bash terminal in any directory by using the **Git Bash Here** option in the right-click context menu, as shown below.
 
@@ -99,12 +99,12 @@ Given there are many ways to use Git either through the command line or the wide
     - Understand how to recognize and deal with merge conflicts.
 - Remotes
     - Understand how to clone a repository.
-    - Understand HTTPS and [SSH protocols](Using_Git_with_SSH.md) for interacting with remote repositories.
+    - Understand HTTPS and [SSH protocols](https://github.com/mmrobotics/Lab-Wiki/wiki/Using_Git_with_SSH) for interacting with remote repositories.
     - Understand how to set up a local branch to track a branch on a remote repository.
     - Understand how remote branches work, especially from the perspective of the local repository.
     - Understand how to push/pull changes to/from the remote repository.
 
-Given that the repositories we have in our lab are private repositories hosted on GitHub and given the fact that hosting services like GitHub and Bitbucket no longer allow simple username and password authentication over the HTTPS protocol, it is important to understand how to use Git with the SSH protocol. See [Using Git with the SSH Protocol](Using_Git_with_SSH.md) for more information.
+Given that the repositories we have in our lab are private repositories hosted on GitHub and given the fact that hosting services like GitHub and Bitbucket no longer allow simple username and password authentication over the HTTPS protocol, it is important to understand how to use Git with the SSH protocol. See [Using Git with the SSH Protocol](https://github.com/mmrobotics/Lab-Wiki/wiki/Using_Git_with_SSH) for more information.
 
 
 ### Learning Resources

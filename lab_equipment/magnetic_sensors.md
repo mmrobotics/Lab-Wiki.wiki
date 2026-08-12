@@ -6,7 +6,7 @@ Here is a list of magnetic sensors we currently have or have used in the lab.
 ---
 ## Handheld-Use Magnetometers
 
-- [Metrolab THM1176-LF](Metrolab_THM1176-LF.md) three-axis Hall magnetometer
+- [Metrolab THM1176-LF](https://github.com/mmrobotics/Lab-Wiki/wiki/Metrolab_THM1176-LF) three-axis Hall magnetometer
 - [Teensy-based magnetometer][teensy-mag-repo] three-axis magnetometer
 - [Honeywell HMR2300][docs] three-axis magnetometer **(Obsolete)**
 - [Hirst GM08][docs] single-axis magnetometer **(Broken)**

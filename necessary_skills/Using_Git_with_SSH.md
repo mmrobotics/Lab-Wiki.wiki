@@ -20,7 +20,7 @@ Setting up SSH is done on a per computer user basis for each Git hosting service
 2. Add the public key to each Git hosting service you want to access.
 3. If you have multiple accounts with the same Git Hosting Service and want to access them all from the same computer user, see the next section which contains instructions for this situation.
 
-To create a private-public key pair you simply must use the `ssh-keygen` command on the command line on Linux. On Windows, the same command can be used from within [Git Bash](Git_Bash_Windows_Installation.md).
+To create a private-public key pair you simply must use the `ssh-keygen` command on the command line on Linux. On Windows, the same command can be used from within [Git Bash](https://github.com/mmrobotics/Lab-Wiki/wiki/Git_Bash_Windows_Installation).
 
 ```
 $ ssh-keygen

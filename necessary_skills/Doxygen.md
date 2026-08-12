@@ -14,7 +14,7 @@ Documentation generation with Doxygen is tremendously easy. All you need to do i
 
 Programming languages supported by Doxygen include C, C++, C#, Python, Fortran, Java, and a few others. Other languages can be supported with additional code.
 
-Doxygen has built-in support to generate inheritance diagrams for C++ classes which can be tremendously helpful for understanding the structure of a code base. For more advanced diagrams and graphs, Doxygen can use the `dot` tool from [Graphviz](https://graphviz.org/). Doxygen can also be easily invoked automatically with [CMake](CMake.md) as part of the build process.
+Doxygen has built-in support to generate inheritance diagrams for C++ classes which can be tremendously helpful for understanding the structure of a code base. For more advanced diagrams and graphs, Doxygen can use the `dot` tool from [Graphviz](https://graphviz.org/). Doxygen can also be easily invoked automatically with [CMake](https://github.com/mmrobotics/Lab-Wiki/wiki/CMake) as part of the build process.
 
 ---
 ## Learning Doxygen
