@@ -1,4 +1,4 @@
-[Home](../Home)
+[Home](home)
 # Universal Robots UR5e 6-DOF Robot Arms
 
 **Contents**
@@ -35,7 +35,7 @@ The **5** in **UR5e** refers to the payload the robot can support in kilograms (
 ---
 ## Multiple Robots
 
-Our lab has two UR5e's. They are referred to as the "north" and "south" arms, and their placements on the table that holds onto them correspond to these cardinal directions. They are also labelled accordingly on the base of the physical robot, as well as on each robot's control box. 
+Our lab has two UR5e's. They are referred to as the "north" and "south" arms, and their placements on the table that holds onto them correspond to these cardinal directions. They are also labelled accordingly on the base of the physical robot, as well as on each robot's control box.
 
 > :warning: **The two robots are connected to one another such that the Emergency Stop on the north UR5e functions as the Emergency Stop for BOTH the north and south UR5e's.**
 
@@ -46,7 +46,7 @@ Our lab has two UR5e's. They are referred to as the "north" and "south" arms, an
 
 The emergency stop signals of both robots, north and south, are connected to each other such that when the emergency stop is pressed on **EITHER** robot, both robots will undergo a Category 1 Stop (see Universal Robots e-Series manual pp. I-14 for more information regarding Stop Categories). This has the consequence that both robots must turned on during operation, even if you only want to use one robot. The robots are electrically connected according to the diagram on pp. I-36 of the Universal Robots e-Series Manual, where the north UR5e is robot "A" and the south UR5e is robot "B".
 
-The digital I/O signal ports inside the north control box have been connected to the LED signal tower stack (the stoplight-like light) and the relay connecting power to the end-effector (currently the [JIMEE](https://github.com/mmrobotics/Lab-Wiki/wiki/JIMEE)) such that when the emergency stop button on the teach pendant is pressed, power to the end-effector is disconnected. Power to the end-effector is similarly disconnected when the UR5e is powered off. 
+The digital I/O signal ports inside the north control box have been connected to the LED signal tower stack (the stoplight-like light) and the relay connecting power to the end-effector (currently the [JIMEE](https://github.com/mmrobotics/Lab-Wiki/wiki/JIMEE)) such that when the emergency stop button on the teach pendant is pressed, power to the end-effector is disconnected. Power to the end-effector is similarly disconnected when the UR5e is powered off.
 
 The status light and end-effector power relay are connected to the I/O ports inside the north UR5e e-Series control box via an aviation plug and a 6-conductor wire with the following configuration:
 

@@ -1,4 +1,4 @@
-[Home](../Home)
+[Home](home)
 # SAMM - Spherical-Actuator-Magnet Manipulator
 
 **Contents**
@@ -35,7 +35,7 @@ The three motors of the SAMM are each driven by an [ESCON 36/2 DC servo controll
 | Motor Speed Constant                | 201.0 rpm/V                                 |         |
 | Motor Thermal Time Constant Winding | 15.9 sec                                    |         |
 | Max. Permissible Speed              | 3840.0 rpm                                  |         |
-| Nominal Current                     | 0.57 A                                      |         | 
+| Nominal Current                     | 0.57 A                                      |         |
 | Max. Output Current Limit           | 3.24 A                                      |         |
 | Type of Speed Sensor                | Digital Incremental Encoder                 |         |
 | Encoder Resolution                  | 512 counts/turn                             |         |

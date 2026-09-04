@@ -1,4 +1,4 @@
-[Home](../Home)
+[Home](home)
 # Qt Application Framework and Qt Creator
 
 Qt is pronounced "*cute*", not "*cue tee*".

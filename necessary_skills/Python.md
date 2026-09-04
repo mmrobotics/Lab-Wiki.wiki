@@ -1,4 +1,4 @@
-[Home](../Home)
+[Home](home)
 # Python
 
 **Contents**
@@ -94,7 +94,7 @@ Mambaforge is the same as Miniforge but comes with mamba pre-installed (in addit
     conda install mamba -n base -c conda-forge
 
  >:warning: **WARNING:** Installing mamba into any other environment than base can cause unexpected behavior!
- 
+
  Mamba is a drop-in replacement for conda that uses the same commands and configuration options but is faster and gives better error messages. Almost anywhere you use `conda` you can use `mamba` instead. **The only difference is that you should still use `conda` for activation and deactivation.**
 
 - [Mamba Documentation](https://mamba.readthedocs.io/en/latest/index.html)
