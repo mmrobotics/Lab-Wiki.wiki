@@ -4,7 +4,7 @@
 Ansys Maxwell is Finite Element Analysis software contained within Ansys Electronics Desktop (AEDT), not Ansys Workbench, used to simulate electro-magnetic phenomena. Simulations can be performed for 2D or 3D, and either statically or transient.
 
 # Tutorial Modules
-The following modules were created by Ansys to onboard users into the software. The collection is a work in progress, as these modules are not listed conveniently on any Ansys webpage (at time of writing), and this list is the result of much google-foo.
+The following modules were created by Ansys to onboard users into the software.
 
 - Module 1:
     - [Basics](useful_resources/Ansys_Maxwell_Modules/Module_1_Basics.pdf)
@@ -27,7 +27,9 @@ The following modules were created by Ansys to onboard users into the software. 
     - [Workshop 4.2](useful_resources/Ansys_Maxwell_Modules/Workshop_4_2_Parametric_Analysis.pdf) Parametric Analysis
 - Module 5:
     - [Multiphysics](useful_resources/Ansys_Maxwell_Modules/Module_5_Multiphysics.pdf)
+    - [Workshop 5.1](useful_resources/Ansys_Maxwell_Modules/Workshop_5_1_Electromagnetic-Mechanical_Coupling.pdf) Electromagnetic-Mechanical Coupling
     - [Workshop 5.2](useful_resources/Ansys_Maxwell_Modules/Workshop_5_2_Electromagnetic_Thermal_Coupling.pdf) Magnetic Thermal Coupling
+    - [Workshop 5.3](useful_resources/Ansys_Maxwell_Modules/Workshop_5_3_Eddy_Current_Solver_and_Steady_State_Thermal.pdf) Eddy Current Solver & Steady State Thermal
 
 
 # Scripting
