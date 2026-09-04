@@ -1,4 +1,4 @@
-[Home](../Home)
+[Home](home)
 # Installing Git Bash on Windows
 
 Git Bash allows you to use Git in a Bash shell for Windows (i.e. on the command line like you would on Linux). The easiest way to install and use Git Bash on Windows is to install it from the [Git for Windows](https://gitforwindows.org/) project. Unfortunately, the installation of Git Bash has several options that will likely be unfamiliar to a novice Git user, making the installation process rather confusing. Below are instructions for installing Git Bash taken from [here](https://adamtheautomator.com/git-bash/) which attempt to explain a bit about some of these options:

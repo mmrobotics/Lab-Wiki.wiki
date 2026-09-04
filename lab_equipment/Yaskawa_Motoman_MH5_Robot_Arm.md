@@ -1,4 +1,4 @@
-[Home](../Home)
+[Home](home)
 # Yaskawa Motoman MH5 6-DOF Robot Arm
 
 **Contents**
@@ -11,7 +11,7 @@
 The Yaskawa Motoman MH5 6-DOF Robot Arm is our blue industrial robot arm found inside an aluminum safety cage. Specifically, the MH5 refers to the robot manipulator arm itself. The DX100 is the large controller box found underneath the MH5 and is responsible for driving the robot. Connected to the DX100 is a handheld pendant device that is used to manually control the robot. The robot can be software controlled using a computer communicating with the DX100 over Ethernet. A software implementation for controlling the robot from a host computer has been implemented in the [Robotics Framework][rob] (see details in the *Software Control from a Host Computer Using the Robotics Framework* section below).
 
 - [MH5 and DX100 Documentation][docs]
-    
+
     Contains:
 
     - Documentation from the manufacturer
@@ -112,7 +112,7 @@ It is important that all other network interfaces on the host computer (e.g. a c
 
 ### The MH5Robot C++ Class
 
-The Core component of the [Robotics Framework][rob] contains a C++ class that can be used for software control of the MH5 robot. The class is called `MH5Robot` and is found under the `Robots/Motoman` directory of the framework. The `MH5Robot` class is hard-coded to expect that the IP address of the DX100 is configured as stated in the *IP Network Interface Settings* section above. Documentation on the `MH5Robot` class can be obtained by building the framework documentation. Please see the [Robotics Framework][rob] repository for details on its usage and building its documentation. 
+The Core component of the [Robotics Framework][rob] contains a C++ class that can be used for software control of the MH5 robot. The class is called `MH5Robot` and is found under the `Robots/Motoman` directory of the framework. The `MH5Robot` class is hard-coded to expect that the IP address of the DX100 is configured as stated in the *IP Network Interface Settings* section above. Documentation on the `MH5Robot` class can be obtained by building the framework documentation. Please see the [Robotics Framework][rob] repository for details on its usage and building its documentation.
 
 The `MH5Robot` class is integrated rather thoroughly with the rest of the Robotics Framework. Therefore, it is not recommended to attempt to use this class separately from the framework (e.g. to copy the source files and use them directly in your own project). Please use the framework as it was intended if you wish to use the `MH5Robot` class.
 

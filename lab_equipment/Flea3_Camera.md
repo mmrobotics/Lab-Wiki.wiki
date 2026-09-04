@@ -1,4 +1,4 @@
-[Home](../Home)
+[Home](home)
 # Flea 3 Camera
 
 **Contents**

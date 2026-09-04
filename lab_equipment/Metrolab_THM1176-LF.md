@@ -1,4 +1,4 @@
-[Home](../Home)
+[Home](home)
 # Metrolab THM1176-LF Three-Axis Hall Magnetometer
 
 > **IMPORTANT**: Please be careful with this magnetometer and avoid exposure to fields stronger than 3 T. It has been sent to the manufacturer to be fixed multiple times and we want to avoid this need in the future.

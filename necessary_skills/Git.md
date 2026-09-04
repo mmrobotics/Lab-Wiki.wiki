@@ -1,4 +1,4 @@
-[Home](../Home)
+[Home](home)
 # Git
 
 **Contents**
@@ -37,7 +37,7 @@ Git Bash allows you to use Git in a Bash shell for Windows (i.e. on the command 
 
 Once Git Bash is installed, you can pull up a Git Bash terminal in any directory by using the **Git Bash Here** option in the right-click context menu, as shown below.
 
-![Launching Git Bash from Right-CLick Context Menu](images/Git_Bash_Windows_context_menu.webp)
+![Launching Git Bash from Right-CLick Context Menu](necessary_skills/images/Git_Bash_Windows_context_menu.webp)
 
 #### Git on Linux
 

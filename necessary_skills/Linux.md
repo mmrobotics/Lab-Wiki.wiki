@@ -1,4 +1,4 @@
-[Home](../Home)
+[Home](home)
 # Linux
 
 **Contents**
@@ -104,7 +104,7 @@ This section lists websites that are useful as Linux and Ubuntu reference and do
     - Standards most Unix-like operating systems follow to improve compatibility across systems.
 - [Filesystem Hierarchy Standard](https://refspecs.linuxfoundation.org/fhs.shtml)
     - Standard for how the directories on a Unix-like system should be organized. Very useful for programmers.
-- [Debian Policy Manual](https://www.debian.org/doc/debian-policy/index.html#) 
+- [Debian Policy Manual](https://www.debian.org/doc/debian-policy/index.html#)
     - Policies like the POSIX Standard but specific to Debian distributions.
     - Useful for Ubuntu since it is Debian-based.
 
@@ -192,7 +192,7 @@ Some common group-related tasks are explained below. You may need to prepend the
 ### List Groups
 
     groups <username>
-    
+
 Lists the groups that a particular user belongs to. If you omit the `<username>` argument, the command will list groups for the current process (This essentially means groups for the currently logged in user, but keep in mind that if you've modified the groups you belong to in the same terminal instance, this change is not reflected in that terminal instance. Therefore, omitting the `<username>` argument will not show the changes you have made).
 
     id <username>
@@ -206,7 +206,7 @@ Lists all groups on the system. The output will also show you which user account
 ### Add/Remove Group for User
 
     usermod -a -G <groupname> <username>
-    
+
 Adds user `<username>` to group `<groupname>`. Specifically, `<groupname>` will be a secondary group for `<username>`.
 
     usermod -a -G <groupname1>,<groupname2>,<groupname3> <username>
@@ -214,7 +214,7 @@ Adds user `<username>` to group `<groupname>`. Specifically, `<groupname>` will 
 Used to add a user to multiple groups in the same command. Simply separate the groups with commas. You may list as many groups as you like.
 
     usermod -g <groupname> <username>
-    
+
 Sets `<groupname>` as the primary group for `<username>`.
 
     gpasswd --delete <username> <groupname>

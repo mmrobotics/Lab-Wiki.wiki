@@ -1,4 +1,4 @@
-[Home](../Home)
+[Home](home)
 # OpenCV Computer Vision Library
 
 [OpenCV](https://opencv.org/) is the most widely used computer vision library. It has interfaces for C++, Python, and Java. The OpenCV library is composed of several modules that each contain functions and classes for performing various computer vision related tasks.

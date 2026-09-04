@@ -1,4 +1,4 @@
-[Home](../Home)
+[Home](home)
 # How to Edit this Wiki
 
 This page will help you learn how to edit this wiki to add your own contributions. The [GitHub documentation][1] also has more information about using a wiki.
@@ -17,7 +17,7 @@ There are two ways to edit this wiki:
     - Only good for **quick and small edits**
 2. Edit locally on your computer using a text editor and Git
     - Good for **edits of any kind**, especially larger edits
-    - This is the only option available for adding images and PDFs or changing the directory structure of the wiki itself 
+    - This is the only option available for adding images and PDFs or changing the directory structure of the wiki itself
 
 ---
 ## Edit Using A Web Browser - Quick and Small Edits
