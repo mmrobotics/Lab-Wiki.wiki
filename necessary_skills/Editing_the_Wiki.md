@@ -93,7 +93,7 @@ Similar to images, PDFs can be added to the wiki file structure and referenced f
 - Use directories to keep files and images organized.
 - Add a table of contents at the top of larger pages using `[TOC]` (see the source of this page for an example).
 
-[1]: https://confluence.atlassian.com/x/FA4zDQ
+[1]: https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content
 [2]: https://marketplace.visualstudio.com/items?itemName=hbrok.markdown-preview-bitbucket
 [3]: https://marketplace.visualstudio.com/items?itemName=bierner.markdown-preview-github-styles
 [4]: https://marketplace.visualstudio.com/items?itemName=bierner.markdown-emoji
