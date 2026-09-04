@@ -54,7 +54,7 @@ Please see [How to Edit this Wiki](https://github.com/mmrobotics/Lab-Wiki/wiki/E
 ---
 ## Useful Resources
 
-- [Adobe Illustrator](/useful_resources/Adobe_Illustrator.md)
+- [Adobe Illustrator](https://github.com/mmrobotics/Lab-Wiki/wiki/Adobe_Illustrator)
 - [Visual Studio Code](https://github.com/mmrobotics/Lab-Wiki/wiki/Visual_Studio_Code)
 - [Eigen Linear Algebra Library for C++](https://github.com/mmrobotics/Lab-Wiki/wiki/Eigen_Library)
 - [OpenCV Computer Vision Library](https://github.com/mmrobotics/Lab-Wiki/wiki/OpenCV)
