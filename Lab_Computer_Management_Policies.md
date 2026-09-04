@@ -1,4 +1,4 @@
-[Home](Home)
+[Home](Home.md)
 # Lab Computer Management Policies
 
 **Contents**
