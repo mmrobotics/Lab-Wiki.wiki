@@ -26,6 +26,7 @@ Please see [How to Edit this Wiki](https://github.com/mmrobotics/Lab-Wiki/wiki/E
 ### All Lab Members
 
 - [How to Edit this Wiki](https://github.com/mmrobotics/Lab-Wiki/wiki/Editing_the_Wiki)
+- [LaTeX Syntax](https://github.com/mmrobotics/Lab-Wiki/wiki/Latex)
 - [Markdown Syntax](https://github.com/mmrobotics/Lab-Wiki/wiki/Markdown)
 - [Git](https://github.com/mmrobotics/Lab-Wiki/wiki/Git)
     - [Git Cheatsheet](necessary_skills/Atlassian_Git_Cheatsheet.pdf)
