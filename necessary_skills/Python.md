@@ -59,8 +59,8 @@ Anaconda is a set of repositories filled with data science packages (including a
 - [Anaconda.org](https://anaconda.org/)
 - [conda Documentation](https://conda.io/en/latest/)
 - conda Cheatsheet
-    - [4.12.x](conda_4.12_cheatsheet.pdf)
-    - [4.6.x](conda_4.6_cheatsheet.pdf)
+    - [4.12.x](necessary_skills/conda_4.12_cheatsheet.pdf)
+    - [4.6.x](necessary_skills/conda_4.6_cheatsheet.pdf)
 - [Conda: Myths and Misconceptions](http://jakevdp.github.io/blog/2016/08/25/conda-myths-and-misconceptions/)
 
 ### Several Ways To Install: Anaconda, Miniconda, Miniforge, and Mambaforge

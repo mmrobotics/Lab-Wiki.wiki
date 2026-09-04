@@ -38,9 +38,9 @@ Our lab has a simple [example CMake-based C++ project](https://github.com/mmrobo
 
 ### Books
 
-- [Professional CMake Reference Textbook](Professional_CMake_11th_Edition.pdf)
+- [Professional CMake Reference Textbook](necessary_skills/Professional_CMake_11th_Edition.pdf)
     - A complete learning and reference textbook
-- Modern CMake Book - [Web](https://cliutils.gitlab.io/modern-cmake/) or [PDF](Modern_CMake.pdf)
+- Modern CMake Book - [Web](https://cliutils.gitlab.io/modern-cmake/) or [PDF](necessary_skills/Modern_CMake.pdf)
     - A shorter learning textbook
     - The book is meant to be a living document online so the web link should be the most up-to-date way to access the book. A PDF copy has been added to the wiki for convenience.
 

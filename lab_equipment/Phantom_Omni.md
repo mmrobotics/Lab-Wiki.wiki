@@ -5,6 +5,6 @@
 
 User manuals and installation software can be found in the [phantom-omni-haptic-device][repo] repository.
 
-![](images/phantom_andres.jpeg)
+![](lab_equipment/images/phantom_andres.jpeg)
 
 [repo]: https://github.com/mmrobotics/phantom-omni-haptic-device

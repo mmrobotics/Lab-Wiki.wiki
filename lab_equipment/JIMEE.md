@@ -93,7 +93,7 @@ When the emergency stop has been pressed, everything on the robot is disabled, i
 This document explains all details concerning the construction of a JIMEE end effector. You will need access to the `production_JIMEE` directory on box. Ask Travis Allen for help with this. 
 
 ## What's in a JIMEE
-"Part Number" in the first column refers to the part numbers in [production_JIMEE_exploded_view.pdf](images/production_JIMEE_exploded_view.pdf). Note that **the following list does not contain all of the parts in a JIMEE!** There are two subassemblies listed below that allowed for better organization and clearer assembly instructions than if they were included in this list and in production_JIMEE_exploded_view.pdf or production_JIMEE.sldasm. Additionally, note that this construction guide does NOT include instructions for constructing the JIMEE's hall effect sensor array. 
+"Part Number" in the first column refers to the part numbers in [production_JIMEE_exploded_view.pdf](lab_equipment/images/production_JIMEE_exploded_view.pdf). Note that **the following list does not contain all of the parts in a JIMEE!** There are two subassemblies listed below that allowed for better organization and clearer assembly instructions than if they were included in this list and in production_JIMEE_exploded_view.pdf or production_JIMEE.sldasm. Additionally, note that this construction guide does NOT include instructions for constructing the JIMEE's hall effect sensor array.
 
 | Part Number | Name | Supplier| Supplier Part Number | Quantity | CAD File Name| Related Information |
 | --- | --- | --- | --- | --- | --- | --- |

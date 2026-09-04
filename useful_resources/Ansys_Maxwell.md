@@ -7,7 +7,7 @@ Ansys Maxwell is Finite Element Analysis software contained within Ansys Electro
 The following modules were created by Ansys to onboard users into the software. The collection is a work in progress, as these modules are not listed conveniently on any Ansys webpage (at time of writing), and this list is the result of much google-foo.
 
 - Module 1: 
-    - [Basics](Ansys_Maxwell_Modules/Module_1_Basics.pdf)
+    - [Basics](useful_resources/Ansys_Maxwell_Modules/Module_1_Basics.pdf)
     - [Workshop 1.1](useful_resources/Ansys_Maxwell_Modules/Workshop_1_1_Magnetostatic_2D.pdf) Magnetostatic 2D
     - [Workshop 1.2](useful_resources/Ansys_Maxwell_Modules/Workshop_1_2_Magnetostatic_3D.pdf) Magnetostatic 3D
 - Module 2:

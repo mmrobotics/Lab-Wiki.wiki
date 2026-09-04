@@ -29,7 +29,7 @@ When viewing this wiki on the GitHub website there are controls to create and ed
 To **create a new page**:
 
 1. Click on "Create page" at the top of any wiki page
-![](images/create_page_in_browser.png)
+![](necessary_skills/images/create_page_in_browser.png)
 2. Give your page a title in the "Title" box
     - Do not use spaces in the title. Use underscores for spaces.
     - Do not include `.md` or any other file extension in the title. The extension is implied by the file type selected in the top right corner of the content editor.
@@ -44,7 +44,7 @@ To **create a new page**:
 To **edit a page**:
 
 1. Click on "Edit" in the top right corner of the page you wish to edit
-![](images/edit_page_in_browser.png)
+![](necessary_skills/images/edit_page_in_browser.png)
 2. You may change the title in the "Title" box
 3. You may change the content in the content editor
 4. Add a commit message

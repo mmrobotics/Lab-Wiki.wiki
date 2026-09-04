@@ -154,9 +154,9 @@ Markdown uses an image syntax that is intended to resemble the syntax for links,
 
 The above example references images that are available online through the use of a URL. You can also use a relative path to images that are within the directory structure of the wiki like so:
 
-![](images/UR5e_arm.png)
+![](necessary_skills/images/UR5e_arm.png)
 
-    ![](images/UR5e_arm.png)
+    ![](necessary_skills/images/UR5e_arm.png)
 
 - - -
 # Block Elements

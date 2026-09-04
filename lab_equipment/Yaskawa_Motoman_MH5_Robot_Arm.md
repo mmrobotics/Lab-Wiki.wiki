@@ -37,9 +37,9 @@ Below is the table of DH parameters we use and the corresponding zero-angle diag
 
 > :information_source: **Reminder: Joint i corresponds to axis z<sub>i-1</sub>**
 
-![](images/MH5_DH_parameters.png)
+![](lab_equipment/images/MH5_DH_parameters.png)
 
-![](images/MH5_frame_origins_diagram.png)
+![](lab_equipment/images/MH5_frame_origins_diagram.png)
 
 As indicated in the diagrams above, the robot base coordinate frame is defined as follows. From the point of view of the robot, the x-axis points forward away from the robot, the y-axis points to the left, and the z-axis points upward (these coordinate axes match the ROS standard outlined in [REP 103](https://www.ros.org/reps/rep-0103.html)). A diagram is attached to the peg board in the workspace for quick reference. The base frame origin lies on the joint 1 axis (z<sub>0</sub>) at the same z-height as the Joint 2 axis (z<sub>1</sub>). This results in a base frame that is suspended in the air above the robot's physical base. The DX100 definitely does not internally use these same DH parameters (e.g. three of the joints axis point in the opposite direction from ours), but they may be similar. Regardless, the robot base frame in the diagrams above matches that used internally by the DX100.
 
@@ -64,7 +64,7 @@ The robot is powered on and off using a large switch on the door panel of the DX
 
 The DX100 Programming Pendant is used to control the robot manually. It is primarily designed to program robot motion in factory settings. However, in our lab it is primarily used to manually jog the robot, manage DX100 Controller settings, and view/investigate error and warning messages. Below is a diagram of the pendant.
 
-![](images/DX100_programming_pendant_diagram.png)
+![](lab_equipment/images/DX100_programming_pendant_diagram.png)
 
 A user ID (or password) is required to change the security mode to a higher level which enables access to features and settings. The user IDs have not been changed from the factory presets and can be found in the DX100 Operators Manual. **Do not change the user IDs from the factory presets.** The manual also details each feature and menu allowed in each security mode.
 

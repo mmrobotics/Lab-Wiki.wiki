@@ -61,15 +61,15 @@ There are many learning resources available online and it's up to you how you'd 
 
 This wiki contains several useful PDFs.
 
-- [Linux for Beginners](Linux_for_Beginners.pdf) by Jason Cannon
+- [Linux for Beginners](necessary_skills/Linux_for_Beginners.pdf) by Jason Cannon
     - This book is a great place to start! Read the Introduction and then you can skip down to the "Connecting Directly" section of the "Getting Connected" chapter. The "Getting Connected" chapter mostly deals with accessing a remote Linux server. Keep in mind that this book was probably written in about 2013 so the Ubuntu UI will look a bit different, however, the concepts should all still apply today. You can skip over information that is specific to a distribution family that you are not using (e.g. you can skip RPM-based info if you are using Ubuntu).
     - The `apt` command is now generally preferred over `apt-cache` and `apt-get` since `apt` is a more user-friendly combined interface for these two tools.
-- [Linux Command Line Cheat Sheet](Linux_Command_Line_Cheat_Sheet.pdf) by Jason Cannon
+- [Linux Command Line Cheat Sheet](necessary_skills/Linux_Command_Line_Cheat_Sheet.pdf) by Jason Cannon
     - Section 10 - Installing Packages only shows commands for RPM-based distributions. Package commands for DEB-based distributions are absent.
-- [Linux Administration](Linux_Administration.pdf) by Jason Cannon
+- [Linux Administration](necessary_skills/Linux_Administration.pdf) by Jason Cannon
     - This book is a great lookup reference when you need to perform a particular task or want to know more about a particular topic.
     - The `apt` command is now generally preferred over `apt-cache` and `apt-get` since `apt` is a more user-friendly combined interface for these two tools.
-- [Computer Science from the Bottom Up](Computer_Science_from_the_Bottom_Up.pdf)
+- [Computer Science from the Bottom Up](necessary_skills/Computer_Science_from_the_Bottom_Up.pdf)
     - This is an **excellent** resource to dive deeper into Linux as an operating system and to better understand the writing and running of software. **It is highly recommended reading for those with limited computer science background**. Note the author uses UK English.
 
 ### Free Online Resources

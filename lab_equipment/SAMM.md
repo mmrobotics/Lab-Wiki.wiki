@@ -24,7 +24,7 @@ The SAMM base coordinate frame and the number assignments of the wheel-motor com
 
 > :information_source: The motor and wheel number assignments here in this implementation do not match those used in the TRO paper. In that paper, motor/wheel 1 is assigned the number 3 and motor/wheel 3 is assigned 1. However, the SAMM base coordinate frame is the same as that used in the TRO paper.
 
-![](images/SAMM_frame_diagram.png)
+![](lab_equipment/images/SAMM_frame_diagram.png)
 
 The center of the mounting-hole pattern at the top of the SAMM is located 148 mm from the SAMM base frame in the +z direction (i.e. the center of the pattern expressed in the SAMM base frame is [0, 0, 148 mm]). This mounting-hole pattern is designed for mounting the SAMM directly on the [Yaskawa Motoman MH5 6-DOF Robot Arm](https://github.com/mmrobotics/Lab-Wiki/wiki/Yaskawa_Motoman_MH5_Robot_Arm) tool flange, however, the pattern is standard and the SAMM may fit on other commercially available robot arms. When using the software implementation supplied by the [Robotics Framework][rob], the SAMM must be mounted to the MH5 robot as indicated in the *Software Control from a Host Computer Using the Robotics Framework* section below.
 
@@ -107,7 +107,7 @@ The [Robotics Framework][rob] contains an optional component providing a softwar
 
 The `MH5SAMMDipoleRobot` implementation expects the SAMM to be mounted to the MH5 robot arm as depicted in the zero-angle diagram below.
 
-![](images/MH5_zero_angle_with_SAMM.png)
+![](lab_equipment/images/MH5_zero_angle_with_SAMM.png)
 
 The `SAMM` and `MH5SAMMDipoleRobot` classes are integrated rather thoroughly with the rest of the Robotics Framework. Therefore, it is not recommended to attempt to use these classes separately from the framework (e.g. to copy the source files and use them directly in your own project). Please use the framework as it was intended if you wish to use the `SAMM` and/or `MH5SAMMDipoleRobot` classes.
 

@@ -115,7 +115,7 @@ Here is a list of resources that should help you learn the concepts from the pre
     - Free online Coursera course offered by Atlassian (the company behind Bitbucket). Probably the best way to learn Git.
 - [Introduction to Git and GitHub](https://www.coursera.org/learn/introduction-git-github?specialization=google-it-automation) (Coursera course)
     - Free online Coursera course offered by Google. Also a great way to learn Git, but does not offer a GUI-based learning track. This course is particularly useful for understanding remote repositories.
-- [ProGit Textbook](Pro_Git.pdf)
+- [ProGit Textbook](necessary_skills/Pro_Git.pdf)
     - Considered the official textbook on Git. It's useful, but not necessarily the best/fastest method of learning Git.
-- [Git Cheatsheet](Atlassian_Git_Cheatsheet.pdf)
+- [Git Cheatsheet](necessary_skills/Atlassian_Git_Cheatsheet.pdf)
     - A cheatsheet for command-line users of Git.
