@@ -16,29 +16,29 @@ If something is not covered on this page, you can usually find the syntax you ne
 On this page:
 
 
-* [Span Elements](#markdown-header-span-elements)
-	* [Emphasis](#markdown-header-emphasis)
+* [Span Elements](#span-elements)
+	* [Emphasis](#emphasis)
 
-	* [Strikethrough](#markdown-header-strikethrough)
+	* [Strikethrough](#strikethrough)
 
-	* [Preformatted code](#markdown-header-preformatted-code)
+	* [Preformatted code](#preformatted-code)
 
-	* [Links](#markdown-header-links)
+	* [Links](#links)
 
-	* [Images](#markdown-header-images)
+	* [Images](#images)
 
-* [Block Elements](#markdown-header-block-elements)
-	* [Headings](#markdown-header-headings)
+* [Block Elements](#block-elements)
+	* [Headings](#headings)
 
-	* [Paragraphs and blockquotes](#markdown-header-paragraphs-and-blockquotes)
+	* [Paragraphs and blockquotes](#paragraphs-and-blockquotes)
 
-	* [Lists](#markdown-header-lists)
+	* [Lists](#lists)
 
-	* [Tables](#markdown-header-tables)
+	* [Tables](#tables)
 
-	* [Code and Syntax highlighting](#markdown-header-code-and-syntax-highlighting)
+	* [Code and Syntax highlighting](#code-and-syntax-highlighting)
 
-	* [Horizontal rules](#markdown-header-horizontal-rules)
+	* [Horizontal rules](#horizontal-rules)
 
 - - -
 
