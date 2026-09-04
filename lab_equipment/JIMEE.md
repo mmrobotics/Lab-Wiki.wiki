@@ -1,4 +1,4 @@
-[Home](home)
+[Home](../Home)
 # JIMEE - Junk Immobilizing Magnetic End Effector
 
 **Contents**
@@ -40,7 +40,7 @@ The motor on the JIMEE is driven by an Advanced Motion Controls (AMC) dpralte-02
 | 1  | Black  | GND     | 12 |
 | 2  | White  | PWR     | 13 |
 | 4  | Purple | Standby | 13 |
-| 6  | Green  | Ch A    | 6  |
+| 6  | Green  | Ch A    | 6  | 
 | 8  | Orange | Ch B    | 4  |
 
 The drive accepts reference command signals from a host PC by connecting digital and analog I/O pins from a DAQ card installed in the PC to the I/O port on the servo drive. If you are using the [JIMEE ROS 2 driver][driver_repo], then this DAQ card will be a Sensoray 826 (s826) card. The following table shows the connections necessary in the context of using an s826 card:
@@ -90,20 +90,20 @@ When the emergency stop has been pressed, everything on the robot is disabled, i
 
 ## JIMEE Construction Procedure
 
-This document explains all details concerning the construction of a JIMEE end effector. You will need access to the `production_JIMEE` directory on box. Ask Travis Allen for help with this.
+This document explains all details concerning the construction of a JIMEE end effector. You will need access to the `production_JIMEE` directory on box. Ask Travis Allen for help with this. 
 
 ## What's in a JIMEE
-"Part Number" in the first column refers to the part numbers in [production_JIMEE_exploded_view.pdf](lab_equipment/images/production_JIMEE_exploded_view.pdf). Note that **the following list does not contain all of the parts in a JIMEE!** There are two subassemblies listed below that allowed for better organization and clearer assembly instructions than if they were included in this list and in production_JIMEE_exploded_view.pdf or production_JIMEE.sldasm. Additionally, note that this construction guide does NOT include instructions for constructing the JIMEE's hall effect sensor array.
+"Part Number" in the first column refers to the part numbers in [production_JIMEE_exploded_view.pdf](images/production_JIMEE_exploded_view.pdf). Note that **the following list does not contain all of the parts in a JIMEE!** There are two subassemblies listed below that allowed for better organization and clearer assembly instructions than if they were included in this list and in production_JIMEE_exploded_view.pdf or production_JIMEE.sldasm. Additionally, note that this construction guide does NOT include instructions for constructing the JIMEE's hall effect sensor array. 
 
 | Part Number | Name | Supplier| Supplier Part Number | Quantity | CAD File Name| Related Information |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | JIMEE Base | Custom | None | 1 | base.sldprt | Machined from 3/4" Delrin |
-| 2 | 0.125" Brass Dowel Pin | McMaster | 97325A135 | 10 | 97325A135.sldprt | None |
-| 3 | Drive-Side Side Plate| Custom | None | 1 | side_plate_DS.sldprt | Laser cut from 1/4" acrylic |
+| 2 | 0.125" Brass Dowel Pin | McMaster | 97325A135 | 10 | 97325A135.sldprt | None | 
+| 3 | Drive-Side Side Plate| Custom | None | 1 | side_plate_DS.sldprt | Laser cut from 1/4" acrylic | 
 | 4 | Non-Drive-Side Side Plate | Custom | None | 1 | side_plate_NDS.sldprt | Laser cut from 1/4" acrylic |
 | 5 | Front | Custom | None | 1 | front.sldprt | Machined from 1/2" Delrin |
 | 6 | Motor Mount | Custom | None | 1 | motor_mount.sldprt | Machined from 1/2" Delrin |
-| 7 | Motor Shaft Bearing | McMaster | 60355K283 | 2 | 60355K283.sldprt | None |
+| 7 | Motor Shaft Bearing | McMaster | 60355K283 | 2 | 60355K283.sldprt | None | 
 | 8 | Magnet Shaft Bearing | McMaster | 60355K291 | 2 | 60355K601.sldprt | Note part number and filename are different |
 | 9 | Motor Shaft Coupler | McMaster | 8011N126 | 1 | 8011N126.sldprt | None |
 | 10 | Drive-Side Magnet Shaft | Custom | None | 1 | shaft_DS.sldprt | Machined from 6061 aluminum |

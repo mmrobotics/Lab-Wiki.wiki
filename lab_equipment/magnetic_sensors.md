@@ -1,4 +1,4 @@
-[Home](home)
+[Home](../Home)
 # Magnetic Sensors
 
 Here is a list of magnetic sensors we currently have or have used in the lab.

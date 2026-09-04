@@ -1,4 +1,4 @@
-[Home](home)
+[Home](../Home)
 # Using Git with the SSH Protocol
 
 SSH (Secure SHell) is a protocol alternative to HTTPS that can be used by Git to perform network
@@ -103,10 +103,10 @@ transaction. It does not affect how Git specifically behaves.
    particular alias:
    ```
    git clone git@github.com:mainuser/repository.git
-   git clone git@github.com-otheruser:otheruser/repository.git
+   git clone git@github.com-otheruser:otheruser/repository.git 
    ```
    The first `git clone` will use `id_rsa` for authentication and the second
-   `git clone` will use `otheruser_key` for authentication. In both cases, the part
+   `git clone` will use `otheruser_key` for authentication. In both cases, the part 
    between `@` and `:` will be replaced by SSH with `github.com` because that is
    what is set for `HostName` for both aliases in `~/.ssh/config`, which is good
    because that is the actual hostname for GitHub. Keep in mind that

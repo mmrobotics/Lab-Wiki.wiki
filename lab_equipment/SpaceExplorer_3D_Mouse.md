@@ -1,4 +1,4 @@
-[Home](home)
+[Home](../Home)
 # SpaceExplorer 3D Mouse
 
 The 3Dconnexion SpaceExplorer 3D Mouse is a USB mouse with 6-DOF spatial input. This product is discontinued by 3Dconnexion. The [spaceexplorer-3d-mouse][docs] repository contains the contents of a CD-ROM that came with the mouse. It contains documentation and drivers, but the drivers are quite old and there is no guarantee that they will work on modern operating systems. The 3Dconnexion website has a page for [discontinued devices][discontinued] that has links to downloading the latest drivers for these devices, however, it appears that the drivers are only available for Windows. The primary purpose of the driver is to customize the mouse, etc.

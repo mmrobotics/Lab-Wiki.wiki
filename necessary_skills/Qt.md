@@ -1,9 +1,9 @@
-[Home](home)
+[Home](../Home)
 # Qt Application Framework and Qt Creator
 
 Qt is pronounced "*cute*", not "*cue tee*".
 
->**IMPORTANT:** A good understanding of [C++](https://github.com/mmrobotics/Lab-Wiki/wiki/C_and_Cpp) and [CMake](necessary_skills/CMake) is a prerequisite for learning and using Qt!
+>**IMPORTANT:** A good understanding of [C++](https://github.com/mmrobotics/Lab-Wiki/wiki/C_and_Cpp) and [CMake](https://github.com/mmrobotics/Lab-Wiki/wiki/CMake) is a prerequisite for learning and using Qt!
 
 **Contents**
 
@@ -26,7 +26,7 @@ The links below can be used to explore the features/modules of the Qt Framework 
 ---
 ## The Build Process for Qt-based Projects
 
-Qt-based projects can be built using the [CMake](necessary_skills/CMake) build system. In fact, CMake is the official build system as of Qt 6. Under CMake, your *project file* (the file describing the source files that make up your project, how to build them, and which libraries and Qt Framework modules to link to) is a simple `CMakeLists.txt` file. There are official CMake variables for configuring Qt-based projects (see the *Learning the Qt Framework and Qt Creator* section).
+Qt-based projects can be built using the [CMake](https://github.com/mmrobotics/Lab-Wiki/wiki/CMake) build system. In fact, CMake is the official build system as of Qt 6. Under CMake, your *project file* (the file describing the source files that make up your project, how to build them, and which libraries and Qt Framework modules to link to) is a simple `CMakeLists.txt` file. There are official CMake variables for configuring Qt-based projects (see the *Learning the Qt Framework and Qt Creator* section).
 
 Although CMake can be used with Qt versions before Qt 6, the official build system before Qt 6 (Qt 5 and earlier) is [qmake][qmake]. qmake is similar to CMake but the project file has a `.pro` extension and its content uses a different syntax specific to qmake. Since CMake is now the official build system for Qt, **it is recommended to avoid qmake in favor of CMake for all new projects, even Qt 5 projects**. qmake is mentioned here because you may encounter older projects that still use it. Thus you should be familiar with qmake so you know how to identify qmake projects and have an idea of what to learn if you need to work with them or convert them to CMake projects.
 

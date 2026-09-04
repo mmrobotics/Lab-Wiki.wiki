@@ -1,4 +1,4 @@
-[Home](home)
+[Home](../Home)
 # Linux
 
 **Contents**
@@ -8,7 +8,7 @@
 ---
 ## Introduction
 
-Linux is a powerful operating system (OS) that is used in a great deal of robotic systems (it was the only OS supported by [ROS](necessary_skills/ROS) until recently). Linux philosophy is quite different from more mainstream operating systems such as Windows and MacOS that focus on a graphical user interface (GUI) as the primary means for users to interact with the system. This means it is rather easy for new users of Linux to become overwhelmed or confused even if they consider themselves pretty computer savvy, but don't let this deter you from learning! This page is intended to help you get up to speed with Linux and there are a lot of useful online resources at your disposal. Simply be prepared that your knowledge from other operating systems will not necessarily trivialize the transition for you. Also be aware that simple tasks like creating a new text file may at first take you longer than you are used to, but be patient as you become acquainted with the way Linux likes to do things. In Linux, the command line terminal is still a prominent part of user interaction and you will not be able to become a proficient user without taking the time to develop this skill. Although Linux may seem archaic or cumbersome at first, there is a reason it is still widely used today and you won't regret developing this skill as a robotics engineer.
+Linux is a powerful operating system (OS) that is used in a great deal of robotic systems (it was the only OS supported by [ROS](https://github.com/mmrobotics/Lab-Wiki/wiki/ROS) until recently). Linux philosophy is quite different from more mainstream operating systems such as Windows and MacOS that focus on a graphical user interface (GUI) as the primary means for users to interact with the system. This means it is rather easy for new users of Linux to become overwhelmed or confused even if they consider themselves pretty computer savvy, but don't let this deter you from learning! This page is intended to help you get up to speed with Linux and there are a lot of useful online resources at your disposal. Simply be prepared that your knowledge from other operating systems will not necessarily trivialize the transition for you. Also be aware that simple tasks like creating a new text file may at first take you longer than you are used to, but be patient as you become acquainted with the way Linux likes to do things. In Linux, the command line terminal is still a prominent part of user interaction and you will not be able to become a proficient user without taking the time to develop this skill. Although Linux may seem archaic or cumbersome at first, there is a reason it is still widely used today and you won't regret developing this skill as a robotics engineer.
 
 ---
 ## Background and Linux Distributions
@@ -61,21 +61,21 @@ There are many learning resources available online and it's up to you how you'd 
 
 This wiki contains several useful PDFs.
 
-- [Linux for Beginners](necessary_skills/Linux_for_Beginners.pdf) by Jason Cannon
+- [Linux for Beginners](Linux_for_Beginners.pdf) by Jason Cannon
     - This book is a great place to start! Read the Introduction and then you can skip down to the "Connecting Directly" section of the "Getting Connected" chapter. The "Getting Connected" chapter mostly deals with accessing a remote Linux server. Keep in mind that this book was probably written in about 2013 so the Ubuntu UI will look a bit different, however, the concepts should all still apply today. You can skip over information that is specific to a distribution family that you are not using (e.g. you can skip RPM-based info if you are using Ubuntu).
     - The `apt` command is now generally preferred over `apt-cache` and `apt-get` since `apt` is a more user-friendly combined interface for these two tools.
-- [Linux Command Line Cheat Sheet](necessary_skills/Linux_Command_Line_Cheat_Sheet.pdf) by Jason Cannon
+- [Linux Command Line Cheat Sheet](Linux_Command_Line_Cheat_Sheet.pdf) by Jason Cannon
     - Section 10 - Installing Packages only shows commands for RPM-based distributions. Package commands for DEB-based distributions are absent.
-- [Linux Administration](necessary_skills/Linux_Administration.pdf) by Jason Cannon
+- [Linux Administration](Linux_Administration.pdf) by Jason Cannon
     - This book is a great lookup reference when you need to perform a particular task or want to know more about a particular topic.
     - The `apt` command is now generally preferred over `apt-cache` and `apt-get` since `apt` is a more user-friendly combined interface for these two tools.
-- [Computer Science from the Bottom Up](necessary_skills/Computer_Science_from_the_Bottom_Up.pdf)
+- [Computer Science from the Bottom Up](Computer_Science_from_the_Bottom_Up.pdf)
     - This is an **excellent** resource to dive deeper into Linux as an operating system and to better understand the writing and running of software. **It is highly recommended reading for those with limited computer science background**. Note the author uses UK English.
 
 ### Free Online Resources
 
 - [UNIX Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/)
-    - This quick tutorial is recommended by the [ROS](necessary_skills/ROS) tutorials.
+    - This quick tutorial is recommended by the [ROS](https://github.com/mmrobotics/Lab-Wiki/wiki/ROS) tutorials.
     - The tutorial mostly focuses on teaching commands for the command line but contains a lot of useful contextual/background information too.
     - Tutorial **seven** is particularly useful and covers material related to building source code which is not covered by the Jason Cannon resources.
 
@@ -104,7 +104,7 @@ This section lists websites that are useful as Linux and Ubuntu reference and do
     - Standards most Unix-like operating systems follow to improve compatibility across systems.
 - [Filesystem Hierarchy Standard](https://refspecs.linuxfoundation.org/fhs.shtml)
     - Standard for how the directories on a Unix-like system should be organized. Very useful for programmers.
-- [Debian Policy Manual](https://www.debian.org/doc/debian-policy/index.html#)
+- [Debian Policy Manual](https://www.debian.org/doc/debian-policy/index.html#) 
     - Policies like the POSIX Standard but specific to Debian distributions.
     - Useful for Ubuntu since it is Debian-based.
 
@@ -192,7 +192,7 @@ Some common group-related tasks are explained below. You may need to prepend the
 ### List Groups
 
     groups <username>
-
+    
 Lists the groups that a particular user belongs to. If you omit the `<username>` argument, the command will list groups for the current process (This essentially means groups for the currently logged in user, but keep in mind that if you've modified the groups you belong to in the same terminal instance, this change is not reflected in that terminal instance. Therefore, omitting the `<username>` argument will not show the changes you have made).
 
     id <username>
@@ -206,7 +206,7 @@ Lists all groups on the system. The output will also show you which user account
 ### Add/Remove Group for User
 
     usermod -a -G <groupname> <username>
-
+    
 Adds user `<username>` to group `<groupname>`. Specifically, `<groupname>` will be a secondary group for `<username>`.
 
     usermod -a -G <groupname1>,<groupname2>,<groupname3> <username>
@@ -214,7 +214,7 @@ Adds user `<username>` to group `<groupname>`. Specifically, `<groupname>` will 
 Used to add a user to multiple groups in the same command. Simply separate the groups with commas. You may list as many groups as you like.
 
     usermod -g <groupname> <username>
-
+    
 Sets `<groupname>` as the primary group for `<username>`.
 
     gpasswd --delete <username> <groupname>

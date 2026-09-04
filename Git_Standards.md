@@ -1,7 +1,7 @@
 [Home](Home)
 # Lab Git Standards
 
-This pages contains the standards that everyone in the lab is expected to follow when using Git and GitHub. If you do not know what Git is or how to use it, please start at the [Git page](necessary_skills/Git).
+This pages contains the standards that everyone in the lab is expected to follow when using Git and GitHub. If you do not know what Git is or how to use it, please start at the [Git page](https://github.com/mmrobotics/Lab-Wiki/wiki/Git).
 
 **Contents**
 

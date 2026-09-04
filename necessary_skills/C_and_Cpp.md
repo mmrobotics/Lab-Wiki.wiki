@@ -1,4 +1,4 @@
-[Home](home)
+[Home](../Home)
 # C/C++ Programming Language
 
 **Contents**
@@ -42,10 +42,10 @@ Here is a list of topics you should make sure to understand:
 - The concept of a *translation unit*
 - What files constitute a library and what they're all for
 - Types of library files and the role they play in compilation/linking
-    - Static library files, `.a` on Linux and `.lib` on Windows
+    - Static library files, `.a` on Linux and `.lib` on Windows 
     - Dynamic library files, `.so` on Linux and `.dll` on Windows (on Windows there is also another file necessary to use `.dll` files that has the same `.lib` extension as static library files)
 - How to link against a library
-- Build systems (their purpose and how to use them) with particular focus on learning [CMake](necessary_skills/CMake) and obtaining at least a high-level understanding of [Make and Makefiles](https://www.gnu.org/software/make/).
+- Build systems (their purpose and how to use them) with particular focus on learning [CMake](https://github.com/mmrobotics/Lab-Wiki/wiki/CMake) and obtaining at least a high-level understanding of [Make and Makefiles](https://www.gnu.org/software/make/).
 
 
 Unfortunately, there is no good single source to find the information of everything listed above. See the *Learning Resources* section for a list of resources that can help you learn these topics.
@@ -83,9 +83,9 @@ The C++ Standard Library is a set of header files that you can include in your s
 ---
 ## Learning Resources
 
-There are a huge number of resources to learn C++ online. However, none of them are perfect. At the moment, probably the best method of learning C++ is to use [The Cherno's C++ playlist](https://www.youtube.com/playlist?list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb) on YouTube.
+There are a huge number of resources to learn C++ online. However, none of them are perfect. At the moment, probably the best method of learning C++ is to use [The Cherno's C++ playlist](https://www.youtube.com/playlist?list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb) on YouTube. 
 
-By far, the best source as a reference for the C++ language and the C++ Standard Library is [cppreference.com](https://en.cppreference.com/w/).
+By far, the best source as a reference for the C++ language and the C++ Standard Library is [cppreference.com](https://en.cppreference.com/w/). 
 
 Below is a list of further resources that members of the lab have found useful.
 

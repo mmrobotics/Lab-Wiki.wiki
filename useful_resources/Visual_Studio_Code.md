@@ -1,4 +1,4 @@
-[Home](home)
+[Home](../Home)
 # Visual Studio Code
 
 The [Visual Studio Code home page][1] has a link to install VS Code on Windows and Linux. The page should auto-detect your operating system and suggest the best download for you but you should verify it is suggesting the correct package format for your Linux distribution.
@@ -6,8 +6,8 @@ The [Visual Studio Code home page][1] has a link to install VS Code on Windows a
 - [VS Code Documentation][2]
 - [VS Code Documentation GitHub Repository][3]
 - [Introductory Videos][4]
-- [Keyboard Shortcuts for Windows](useful_resources/VSCode_keyboard_shortcuts_windows.pdf)
-- [Keyboard Shortcuts for Linux](useful_resources/VSCode_keyboard_shortcuts_linux.pdf)
+- [Keyboard Shortcuts for Windows](VSCode_keyboard_shortcuts_windows.pdf)
+- [Keyboard Shortcuts for Linux](VSCode_keyboard_shortcuts_linux.pdf)
 
 Tips using VS Code for:
 

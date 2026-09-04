@@ -1,4 +1,4 @@
-[Home](home)
+[Home](../Home)
 # Python
 
 **Contents**
@@ -59,8 +59,8 @@ Anaconda is a set of repositories filled with data science packages (including a
 - [Anaconda.org](https://anaconda.org/)
 - [conda Documentation](https://conda.io/en/latest/)
 - conda Cheatsheet
-    - [4.12.x](necessary_skills/conda_4.12_cheatsheet.pdf)
-    - [4.6.x](necessary_skills/conda_4.6_cheatsheet.pdf)
+    - [4.12.x](conda_4.12_cheatsheet.pdf)
+    - [4.6.x](conda_4.6_cheatsheet.pdf)
 - [Conda: Myths and Misconceptions](http://jakevdp.github.io/blog/2016/08/25/conda-myths-and-misconceptions/)
 
 ### Several Ways To Install: Anaconda, Miniconda, Miniforge, and Mambaforge
@@ -94,7 +94,7 @@ Mambaforge is the same as Miniforge but comes with mamba pre-installed (in addit
     conda install mamba -n base -c conda-forge
 
  >:warning: **WARNING:** Installing mamba into any other environment than base can cause unexpected behavior!
-
+ 
  Mamba is a drop-in replacement for conda that uses the same commands and configuration options but is faster and gives better error messages. Almost anywhere you use `conda` you can use `mamba` instead. **The only difference is that you should still use `conda` for activation and deactivation.**
 
 - [Mamba Documentation](https://mamba.readthedocs.io/en/latest/index.html)

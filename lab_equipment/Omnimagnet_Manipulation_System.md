@@ -1,4 +1,4 @@
-[Home](home)
+[Home](../Home)
 # Omnimagnet Manipulation System
 
 >:warning: **This page is incomplete! Please add any information that may be missing or useful!**
@@ -12,7 +12,7 @@ This PCI card has 62 pins, 32 14-bit analog outputs AO0-AO31 and the rest are gr
 18x Amplifiers model: 30A8
 
 
-The PCI-1724U analog output pin 25 is used to enable all the Amplifiers. Testing with 15 amplifiers plugged in pulls roughly 80mA, the PCI-1724U analog output pins are rated for 10mA. To supply the needed current to the enable pins a relay is used with a wall mounted 5V power supply using the PCI-1724U analog output to trigger the relay instead.
+The PCI-1724U analog output pin 25 is used to enable all the Amplifiers. Testing with 15 amplifiers plugged in pulls roughly 80mA, the PCI-1724U analog output pins are rated for 10mA. To supply the needed current to the enable pins a relay is used with a wall mounted 5V power supply using the PCI-1724U analog output to trigger the relay instead. 
 
 January 2023 the wall mounted 5V power supply is broken, unclear why. Purchased equivalent
 https://www.amazon.com/dp/B09W96X88K
