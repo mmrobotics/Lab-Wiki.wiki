@@ -39,7 +39,7 @@ Git hosting services typically don't allow you to add the same public key to
 multiple accounts on the same hosting service. This is probably because the public key is likely also being used
 by the hosting service to determine which hosting service account has initiated a Git network
 transaction and thereby determine what permissions that account has (see
-[Q & A](#QAndA)). Regardless, if you have multiple accounts with the same Git hosting
+[Q & A](#Q--A)). Regardless, if you have multiple accounts with the same Git hosting
 service (e.g. two GitHub accounts or two Bitbucket accounts) and you want to work
 with repositories associated with two or more of these accounts from the same operating system
 user on the same computer, the correct SSH key must be used for each account. By
@@ -209,7 +209,6 @@ Blog Source: [Setting up multiple GitHub accounts, the nicer way](https://dev.to
 
 ---
 ## Q & A
-<a name="QAndA"></a>
 
 **Why do GitHub and Bitbucket use the `git` user when using SSH (e.g. `git@github.com`)?**
 
