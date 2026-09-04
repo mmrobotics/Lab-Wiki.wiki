@@ -5,6 +5,7 @@
 
 
 Welcome to the lab!
+
 In your first week, try to complete all the tasks described herein.
 
 ## Lab Access
@@ -17,12 +18,12 @@ Consult the Department of Mechanical Engineering front Office at 1550 MEK, and r
 
 ## Setting up Your Lab Computer
 - Follow the protocol listed in the [Lab Computer Management Policies](Lab_Computer_Management_Policies) page. If you have any difficulties, ask another lab member for help.
-- If you need IT support, contact[opers@eng.utah.edu](mailto:opers@eng.utah.edu); make sure to be clear and specific in describing your issue(s) in any correspondence.
+- If you need IT support, contact [opers@eng.utah.edu](mailto:opers@eng.utah.edu); make sure to be clear and specific in describing your issue(s) in any correspondence.
 
 ## Accessing Prior Work
 ### Code and Data
 - Please join our [GitHub organization](https://github.com/mmrobotics)! Ask the current lab manager to send you an invitation to join.
-- The lab has a network drive (group drive) that you can obtain access permissions using your CADE account. Follow the protocol listed in the [Lab Network Drive](Lab_Newtork_Drive) page;
+- The lab has a network drive (group drive) that you can obtain access permissions using your CADE account. Follow the protocol listed in the [Lab Network Drive](https://github.com/mmrobotics/Lab-Wiki/wiki/Lab_Network_Drive) page;
 
 ### Publications
 The [lab website](https://mmrobotics.mech.utah.edu/publications/) is kept up-to-date with new publications and patents.
@@ -33,7 +34,7 @@ If your project will require purchasing anything, you will need to get set up as
 ## Document Generation
 To generate technical documents, we use [Overleaf](https://www.overleaf.com/) which is a collaborative browser-based program that uses the [LaTeX type-setting language](https://www.latex-project.org/). Create a free account!
 
-There's a learning curve, but the basic skills can be learned quickly; see [Latex](https://github.com/mmrobotics/Lab-Wiki/wiki/necessary_skills/Latex) for some tips on getting started.
+There's a learning curve, but the basic skills can be learned quickly; see [Latex](https://github.com/mmrobotics/Lab-Wiki/wiki/Latex) for some tips on getting started.
 
 
 
