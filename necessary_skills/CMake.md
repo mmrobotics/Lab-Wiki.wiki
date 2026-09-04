@@ -7,7 +7,7 @@ CMake is a tool to manage building of source code. Originally, CMake was designe
 
 CMake is widely used for the C and C++ languages, but it may be used to build source code of other languages too. It is a common misconception that the "C" in "CMake" refers to the C and C++ languages. In fact, the "C" stands for *cross-platform*.
 
-Our lab has a simple [example CMake-based C++ project](https://github.com/mmrobotics/example-qt-cmake-project) that depends on the [Qt Framework](https://github.com/mmrobotics/Lab-Wiki/wiki/Qt) and can serve as a template for projects built with CMake.
+Our lab has a simple [example CMake-based C++ project](https://github.com/mmrobotics/example-qt-cmake-project) that depends on the [Qt Framework](necessary_skills/Qt) and can serve as a template for projects built with CMake.
 
 **Contents**
 
@@ -38,9 +38,9 @@ Our lab has a simple [example CMake-based C++ project](https://github.com/mmrobo
 
 ### Books
 
-- [Professional CMake Reference Textbook](Professional_CMake_11th_Edition.pdf)
+- [Professional CMake Reference Textbook](necessary_skills/Professional_CMake_11th_Edition.pdf)
     - A complete learning and reference textbook
-- Modern CMake Book - [Web](https://cliutils.gitlab.io/modern-cmake/) or [PDF](Modern_CMake.pdf)
+- Modern CMake Book - [Web](https://cliutils.gitlab.io/modern-cmake/) or [PDF](necessary_skills/Modern_CMake.pdf)
     - A shorter learning textbook
     - The book is meant to be a living document online so the web link should be the most up-to-date way to access the book. A PDF copy has been added to the wiki for convenience.
 

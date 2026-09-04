@@ -23,11 +23,11 @@ Every computer in the lab must have a user for the purposes of lab computer admi
 
 By having a `labadmin` user on every computer, we can avoid lost data due to forgotten passwords and can create/remove users under which actual research/work should be taking place. The department IT team will usually also put a `localadmin` user (or similar) on Windows operating systems. This user serves the same purpose that the `labadmin` user is meant to serve but we have the `labadmin` users to avoid contacting IT whenever we need to create/remove a user, etc.
 
-In general, each member of the lab should have a **personal user account** on the computer(s) that they regularly use. The reason for this is that things like [SSH authentication with Git](https://github.com/mmrobotics/Lab-Wiki/wiki/Using_Git_with_SSH) and [mounting the lab network drive](https://github.com/mmrobotics/Lab-Wiki/wiki/Lab_Network_Drive) require passwords and authentication that is specific to a particular member of the lab and these things get very messy when multiple people are sharing the same user. It also makes it easy to remove any sensitive personal information such as saved web browser login info (Google Chrome login, etc.), saved cloud drive syncing login info (e.g. Google Drive, OneDrive, etc.), and other similar items when a member of the lab leaves/graduates by simply removing any of their personal user accounts from lab computers.
+In general, each member of the lab should have a **personal user account** on the computer(s) that they regularly use. The reason for this is that things like [SSH authentication with Git](necessary_skills/Using_Git_with_SSH) and [mounting the lab network drive](Lab_Network_Drive) require passwords and authentication that is specific to a particular member of the lab and these things get very messy when multiple people are sharing the same user. It also makes it easy to remove any sensitive personal information such as saved web browser login info (Google Chrome login, etc.), saved cloud drive syncing login info (e.g. Google Drive, OneDrive, etc.), and other similar items when a member of the lab leaves/graduates by simply removing any of their personal user accounts from lab computers.
 
 Exceptions to this rule would be computers on which **all** of the following applies:
 
-- No software development will be conducted (i.e. there will be no interaction with [Git repositories](https://github.com/mmrobotics/Lab-Wiki/wiki/Git))
+- No software development will be conducted (i.e. there will be no interaction with [Git repositories](necessary_skills/Git))
 - Mounting the lab network drive is not necessary
 - Logging into web browsers, cloud drive syncing apps, or anything similar is not necessary
 
@@ -75,7 +75,7 @@ Administrator privileges are required to perform the steps in this section.
 4. Specify a name and username. Note that the name can have spaces and can be changed later on, but **the username cannot have spaces, cannot be changed, and should typically be all lowercase**. For example, the name can be `John Doe` and the username can be `johndoe` or `john`. The username is typically automatically populated from the name field so make sure the username is something you're okay with. The name will be what is displayed on the login screen. The username will be used as the name of your home directory.
 5. Give administrator privileges to the user if necessary.
 6. Specify a password. Be sure to follow the rules as explained above.
-7. Assign necessary groups to the user ([see the Linux page for instructions](https://github.com/mmrobotics/Lab-Wiki/wiki/Linux)). If the new user has administrator privileges, they can perform this step from their own user.
+7. Assign necessary groups to the user ([see the Linux page for instructions](necessary_skills/Linux)). If the new user has administrator privileges, they can perform this step from their own user.
 
 **Remove a user:**
 

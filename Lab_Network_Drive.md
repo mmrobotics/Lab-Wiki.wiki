@@ -12,7 +12,7 @@ The lab has a network drive to store files generated from research conducted by 
 
 Accessing the group drive involves two steps:
 
-1. Obtain access permissions for your CADE account. This is done by the department IT staff and must be authorized by Dr. Abbott. Dr. Abbott usually takes care of this step for you as part of [onboarding](https://github.com/mmrobotics/Lab-Wiki/wiki/Onboarding). If you need this, request it from Dr. Abbott.
+1. Obtain access permissions for your CADE account. This is done by the department IT staff and must be authorized by Dr. Abbott. Dr. Abbott usually takes care of this step for you as part of [onboarding](Onboarding). If you need this, request it from Dr. Abbott.
 2. Mount/Map the group drive to your computer so it can be accessed as if it were a local drive installed inside your computer.
 
 ---

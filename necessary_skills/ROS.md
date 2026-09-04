@@ -12,10 +12,10 @@
 
 In order to learn ROS you need to have relatively strong existing knowledge in computer science and programming. You do not need to be an expert, but you will need to know more than you might think and you shouldn't expect to pick it up in just a few days, especially if your background doesn't include much computer science. Frankly, knowing MATLAB and Arudino is a great start, but if that's all you have experience with you will find yourself lost very quickly. None of this is meant to deter you from learning this very important and useful tool. Rather it is meant to make sure you are successful and help you avoid becoming frustrated and overwhelmed (one must learn to walk before they learn to run). To make sure you're prepared to succeed, the following is a list of things you **must** be comfortable with before you attempt to learn ROS:
 
- - Using a [terminal and command line tools](https://github.com/mmrobotics/Lab-Wiki/wiki/Linux)
+ - Using a [terminal and command line tools](necessary_skills/Linux)
  - Strong programming knowledge in **at least one**, but ideally both of:
-    - [C++](https://github.com/mmrobotics/Lab-Wiki/wiki/C_and_Cpp) and [CMake](https://github.com/mmrobotics/Lab-Wiki/wiki/CMake)
-    - [Python](https://github.com/mmrobotics/Lab-Wiki/wiki/Python)
+    - [C++](necessary_skills/C_and_Cpp) and [CMake](necessary_skills/CMake)
+    - [Python](necessary_skills/Python)
 
 All in all, the more you understand about programming and the logistics of programming, the better off you are. So don't shy away from that computer science goodness.
 

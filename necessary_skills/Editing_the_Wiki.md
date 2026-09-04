@@ -9,7 +9,7 @@ This page will help you learn how to edit this wiki to add your own contribution
 
 ## Introduction
 
-Wiki pages are nothing more than plain text files with the `.md` extension. The `.md` extension indicates that the file is a Markdown file which contains [Markdown syntax](https://github.com/mmrobotics/Lab-Wiki/wiki/Markdown). Markdown syntax allows you to specify text formatting, links to other pages, and do other useful things. **It can also be learned in just an hour or two.** Once written, a Markdown file is then *rendered* (usually by a website like GitHub, Bitbucket, etc.) to display the formatted page. If you are reading this page on GitHub, you are seeing the rendered page.
+Wiki pages are nothing more than plain text files with the `.md` extension. The `.md` extension indicates that the file is a Markdown file which contains [Markdown syntax](necessary_skills/Markdown). Markdown syntax allows you to specify text formatting, links to other pages, and do other useful things. **It can also be learned in just an hour or two.** Once written, a Markdown file is then *rendered* (usually by a website like GitHub, Bitbucket, etc.) to display the formatted page. If you are reading this page on GitHub, you are seeing the rendered page.
 
 There are two ways to edit this wiki:
 
@@ -57,7 +57,7 @@ The "History" button will show a list of commits that modified the file in some 
 ---
 ## Edit Using A Text Editor and Git - All Edits
 
->**IMPORTANT:** Understanding [how to use Git](https://github.com/mmrobotics/Lab-Wiki/wiki/Git) is a prerequisite for this method of editing the wiki!
+>**IMPORTANT:** Understanding [how to use Git](necessary_skills/Git) is a prerequisite for this method of editing the wiki!
 
 The wiki itself is actually a Git repository in its own right that exists alongside the `lab-wiki` repository currently hosting the wiki. This means you can clone it, edit it locally/offline, add images or any other file type, and push it back to GitHub. Pushed changes will be live on the web immediately.
 
@@ -72,7 +72,7 @@ HTTPS
 $ git clone https://github.com/mmrobotics/Lab-Wiki.git/wiki
 ```
 
-Since the Markdown files that makeup the wiki repository just contain plain text, they are easily created and modified with the text editor of your choice. **[Visual Studio Code](https://github.com/mmrobotics/Lab-Wiki/wiki/Visual_Studio_Code) is highly recommended as a preferred text editor** because it has built-in support for Markdown syntax highlighting and IntelliSense out-of-the-box and has a Markdown preview window to see how edits affect the rendered page in real-time. There are extensions to enhance the preview window to see what the page will look like on [Bitbucket][2] or [GitHub][3] as well as enable it to [render emojis][4]. There is also a handy [spell checker extension][5]. All of these extensions can be installed and enabled in seconds from within VS Code with a single click.
+Since the Markdown files that makeup the wiki repository just contain plain text, they are easily created and modified with the text editor of your choice. **[Visual Studio Code](useful_resources/Visual_Studio_Code) is highly recommended as a preferred text editor** because it has built-in support for Markdown syntax highlighting and IntelliSense out-of-the-box and has a Markdown preview window to see how edits affect the rendered page in real-time. There are extensions to enhance the preview window to see what the page will look like on [Bitbucket][2] or [GitHub][3] as well as enable it to [render emojis][4]. There is also a handy [spell checker extension][5]. All of these extensions can be installed and enabled in seconds from within VS Code with a single click.
 
 ### Adding Non-Markdown Files
 

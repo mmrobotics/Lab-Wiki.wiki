@@ -46,7 +46,7 @@ Our lab has two UR5e's. They are referred to as the "north" and "south" arms, an
 
 The emergency stop signals of both robots, north and south, are connected to each other such that when the emergency stop is pressed on **EITHER** robot, both robots will undergo a Category 1 Stop (see Universal Robots e-Series manual pp. I-14 for more information regarding Stop Categories). This has the consequence that both robots must turned on during operation, even if you only want to use one robot. The robots are electrically connected according to the diagram on pp. I-36 of the Universal Robots e-Series Manual, where the north UR5e is robot "A" and the south UR5e is robot "B".
 
-The digital I/O signal ports inside the north control box have been connected to the LED signal tower stack (the stoplight-like light) and the relay connecting power to the end-effector (currently the [JIMEE](https://github.com/mmrobotics/Lab-Wiki/wiki/JIMEE)) such that when the emergency stop button on the teach pendant is pressed, power to the end-effector is disconnected. Power to the end-effector is similarly disconnected when the UR5e is powered off.
+The digital I/O signal ports inside the north control box have been connected to the LED signal tower stack (the stoplight-like light) and the relay connecting power to the end-effector (currently the [JIMEE](lab_equipment/JIMEE)) such that when the emergency stop button on the teach pendant is pressed, power to the end-effector is disconnected. Power to the end-effector is similarly disconnected when the UR5e is powered off.
 
 The status light and end-effector power relay are connected to the I/O ports inside the north UR5e e-Series control box via an aviation plug and a 6-conductor wire with the following configuration:
 
@@ -96,7 +96,7 @@ The safety settings of an **Installation** are password protected. The password 
 
 ### ROS 2 Driver Setup and Usage
 
-The [ROS 2](https://github.com/mmrobotics/Lab-Wiki/wiki/ROS) driver for UR robots consists of several ROS 2 packages. The source code for these packages is hosted on GitHub in repositories managed by the [Universal Robots GitHub Organization][ur-github]. These repositories have branches corresponding to releases of the driver for each ROS 2 distribution. Most of the packages are found in the [Universal_Robots_ROS2_Driver][ros2driver-repo] repository, however, some of the packages exist in other standalone repositories. Here is a summary of the packages and their contents:
+The [ROS 2](necessary_skills/ROS) driver for UR robots consists of several ROS 2 packages. The source code for these packages is hosted on GitHub in repositories managed by the [Universal Robots GitHub Organization][ur-github]. These repositories have branches corresponding to releases of the driver for each ROS 2 distribution. Most of the packages are found in the [Universal_Robots_ROS2_Driver][ros2driver-repo] repository, however, some of the packages exist in other standalone repositories. Here is a summary of the packages and their contents:
 
 - `ur` - meta-package that provides a single point of installation for the released packages. **Introduced in the release for ROS Humble.**
 - `ur_bringup` - launch file and run-time configurations, e.g. controllers. **In the release for ROS Galactic, launch files in this package were moved to the other driver packages (below) and this package was deprecated. This package will be removed in the release for ROS Iron.**
