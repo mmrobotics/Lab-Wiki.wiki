@@ -7,7 +7,7 @@ There are two primary methods of operating a Bambu 3D printer. Printing with Bam
 ## Login Information
 The Bambu printers are connected to a Bambu account with the following login credentials:
 
-**Email:** mag.and.med.robot.lab.bambu@gmail.com
+**Email:** mag.and.med.robot.lab.bambu@gmail.com (the login password for the email itself is FlamencoMagnet)
 
 **Password:** F1amencoMagnet!
 
