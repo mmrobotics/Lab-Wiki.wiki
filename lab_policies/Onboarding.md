@@ -1,7 +1,7 @@
 [Home](Home)
 # Onboarding
 
-> [!WARNING] **This page is incomplete! Please add any information that may be missing or useful!**
+>:warning: **This page is incomplete! Please add any information that may be missing or useful!**
 
 
 Welcome to the lab!
@@ -30,7 +30,7 @@ The [lab website](https://mmrobotics.mech.utah.edu/publications/) is kept up-to-
 
 [Google Scholar](https://scholar.google.com/) is one (of many) resources available that aggregate publications from around the world. Some publications will be open access (anyone on the internet can read them) and others will be hidden behind paywalls. The University of Utah grants access to many of these journals, so you can log in with your school credentials and access the publications.
 
-> [!TIP] You can set up Google alerts for your favorite authors!
+>:tip: You can set up Google alerts for your favorite authors!
 
 #### Your Publications
 After your first publication, you too can create a Google Scholar profile! At the time of writing, Google does **not** allow individuals to create a profile without publications to show (presumably to prevent bots and bloat).
