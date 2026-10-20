@@ -19,6 +19,8 @@ Please see [How to Edit this Wiki](https://github.com/mmrobotics/Lab-Wiki/wiki/E
 - [Lab Computer Management Policies](https://github.com/mmrobotics/Lab-Wiki/wiki/Lab_Computer_Management_Policies)
 - [Git Standards](https://github.com/mmrobotics/Lab-Wiki/wiki/Git_Standards)
 - [Lab Network Drive (Group Drive)](https://github.com/mmrobotics/Lab-Wiki/wiki/Lab_Network_Drive)
+- [Defending your research](https://github.com/mmrobotics/Lab-Wiki/wiki/Defending_Your_Research)
+- [Offboarding](https://github.com/mmrobotics/Lab-Wiki/wiki/Offboarding)
 
 ---
 ## Necessary Skills
