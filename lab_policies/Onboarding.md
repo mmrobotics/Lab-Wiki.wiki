@@ -49,7 +49,7 @@ There's a learning curve, but the basic skills can be learned quickly; see [Late
 
 ## Miscellaneous
 - Every semester, you receive a print quota of **400** pages from the College of Engineering; see the [Engineering IT Support page](https://cade.utah.edu/faq/faq-printing/) for details.
-- If you don't have a (semi-)professional headshot, consider taking one! It will be helpful in a variety of circumstances, including:
+- If you don't have a (semi-)professional headshot, consider taking one! The [U Career Success](https://careers.utah.edu/) office can help if you need it. It will be helpful in a variety of circumstances, including:
     - In your profile on the lab website
     - In your Google Scholar profile
     - In your professional netorking social media
