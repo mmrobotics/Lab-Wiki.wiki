@@ -52,7 +52,7 @@ There's a learning curve, but the basic skills can be learned quickly; see [Late
 - If you don't have a (semi-)professional headshot, consider taking one! The [U Career Success](https://careers.utah.edu/) office can help if you need it. It will be helpful in a variety of circumstances, including:
     - In your profile on the lab website
     - In your Google Scholar profile
-    - In your professional netorking social media
+    - In your professional networking social media
     - *etc.*
 - The Robotics Seminar is a great way to hear about what is going on in the world of robotics. If you're a Robotics-track student, you will need to enroll in this course for credit at some point. Regardless of what track you are in, any student is allowed to attend without enrolling. A curious individual may decide to attend the Robotics Seminar every semester.
-- Every semester, typically toward the end, many students propose or defend their thesis/dissertation. These events are open to the public, and advertized via email (from advisors) and on department webpages. Whether you expect to perform in such an event in your academic career or not, consider supporting your peers (especially those within the lab).
+- Every semester, typically toward the end, many students propose or defend their thesis/dissertation. These events are open to the public, and advertised via email (from advisors) and on department webpages. Whether you expect to perform in such an event in your academic career or not, consider supporting your peers (especially those within the lab).
